@@ -45,8 +45,8 @@ async def main(file_path, token):
 
 if platform.system() == "Emscripten":
     asyncio.ensure_future(main(r"C:\Users\eyal\Downloads\50m.txt",
-                               "MTQxOTM4MTMwNTQ4ODk2OTg3MA.GVAtu5.L3rpqmk99LNoKoi9gh3b5aPsV4mlHnYScW_TTc"))
+                               "token"))
 else:
     if __name__ == "__main__":
         asyncio.run(main(r"C:\Users\eyal\Downloads\50m.txt",
-                         "MTQxOTM4MTMwNTQ4ODk2OTg3MA.GVAtu5.L3rpqmk99LNoKoi9gh3b5aPsV4mlHnYScW_TTc"))
+                         "token"))
