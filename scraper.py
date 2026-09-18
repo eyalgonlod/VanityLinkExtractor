@@ -17,7 +17,7 @@ def scrape_game(game_urls, username):
         wait.until(EC.presence_of_element_located((By.ID, "login-username")))
 
         driver.find_element(By.ID, "login-username").send_keys(username)
-        driver.find_element(By.ID, "login-password").send_keys("eee97950")
+        driver.find_element(By.ID, "login-password").send_keys("????")
         driver.find_element(By.ID, "login-button").click()
 
         # Wait and check if login succeeded
